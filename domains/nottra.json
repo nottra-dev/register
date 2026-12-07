@@ -1,0 +1,10 @@
+{
+  "description": "Nottra — independent portfolio of web apps, case studies and guides.",
+  "owner": {
+    "username": "nottra-dev"
+  },
+  "records": {
+    "CNAME": "nottra-portfolio.vercel.app"
+  },
+  "proxied": false
+}
